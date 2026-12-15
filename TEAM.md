@@ -6,7 +6,7 @@
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
 | Đào Duy Hiếu | `2A202603235` | P1 — Trưởng đánh giá | Tái lập số liệu T2, cắt lát T3, tính recall có trọng số; chuẩn bị nội dung Slide 2–3 và [báo cáo cá nhân](report/team/2A202603235_DaoDuyHieu.md). |
-| Nguyễn Hồng Sơn | `2A202603098` | P2 — Trưởng phân loại | Phụ trách T4: phân loại nguyên nhân, quản lý `ket-qua/triage.json` và `ket-qua/sample40.json`; P4 đã hỗ trợ hoàn thiện và gộp mẫu 40 episode theo hồ sơ hiện có. |
+| Nguyễn Hồng Sơn | `2A202603098` | P2 — Trưởng phân loại | Phụ trách T4: phân loại nguyên nhân, quản lý `ket-qua/triage.json` và `ket-qua/sample40.json`; P4 đã hỗ trợ hoàn thiện và gộp mẫu 40 episode theo hồ sơ hiện có. [Báo cáo cá nhân](report/team/2A202603098_NguyenHongSon.md). |
 | Phạm Hoàng Minh | `2A202603064` | P3 — Trưởng sửa nhãn kiêm Điều phối | Rà soát nhãn 5 sequence, phụ trách T5 và các mốc Git; viết [báo cáo cá nhân](report/team/2A202603064_PhamHoangMinh.md). |
 | Phạm Vũ Tùng Dương | `202603319` | P4 — Trưởng báo cáo; hỗ trợ T4 và T5 | Hoàn thiện T4, bổ sung đề xuất sửa nhãn, ghép báo cáo và slide, thực hiện phần nâng cao; viết [báo cáo cá nhân](report/team/202603319_PhamVuTungDuong.md). |
 
