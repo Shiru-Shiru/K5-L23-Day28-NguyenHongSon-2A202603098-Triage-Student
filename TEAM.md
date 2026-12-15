@@ -1,6 +1,7 @@
 # Thành viên và phân công · Day 28 (Nhóm 4 người — Chia độc lập kiểu lắp Lego)
 
 - **Tên nhóm:** `03098` *(cập nhật tên đầy đủ nếu cần)*
+- **P1 chính thức:** **Đào Duy Hiếu — 2A202603235** *(Trưởng đánh giá)*
 - **Mã nhóm dùng cho `evalkit` và `error_triage.html`:** **`03098`** *(cố định suốt buổi — lệnh lấy mẫu: `python -m evalkit --sample 03098`)*
 
 ## 1. Danh sách thành viên và 4 trụ cột chạy độc lập

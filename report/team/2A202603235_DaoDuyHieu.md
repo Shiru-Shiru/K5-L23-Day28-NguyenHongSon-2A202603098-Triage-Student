@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28
 
-- **MSSV:** 2A202603098
-- **Họ và tên:** Nguyễn Hồng Sơn
+- **MSSV:** 2A202603235
+- **Họ và tên:** Đào Duy Hiếu
 - **Mã nhóm và vai trò:** 03098 · P1 — Trưởng đánh giá
 
 ## Việc đã thực hiện
